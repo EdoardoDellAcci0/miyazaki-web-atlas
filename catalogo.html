@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Catalogo | Miyazaki Web Atlas</title>
+
+  <link rel="stylesheet" href="css/css.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <div class="logo">
+    <a href="index.html">
+      <img src="img/mwa.png" alt="Miyazaki Web Atlas logo">
+    </a>
+  </div>
+
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="catalogo.html">Catalogo</a>
+    <a href="web-project-plan.html">Web Project Plan</a>
+    <a href="https://instagram.com/" target="_blank">Instagram</a>
+  </nav>
+
+</header>
+
+<!-- BREADCRUMBS -->
+<div class="breadcrumbs">
+  <a href="index.html">Home</a>
+  <span>›</span>
+  <span>Catalogo</span>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+
+  <h1>Catalogo Film</h1>
+
+  <p>Esplora la filmografia di Hayao Miyazaki.</p>
+
+</section>
+
+<!-- FILTRI -->
+<section class="section">
+
+  <h2>Esplora il catalogo</h2>
+
+  <div class="catalog-tools">
+
+    <!-- DROPDOWN FILTRO -->
+    <div class="dropdown">
+      <button class="dropbtn" onclick="toggleDropdown()">
+        Filtra per tema ▾
+      </button>
+
+      <div id="themeDropdown" class="dropdown-content">
+
+        <a href="#" onclick="filterTheme('all'); return false;">Tutti i temi</a>
+        <a href="#" onclick="filterTheme('natura'); return false;">Natura</a>
+        <a href="#" onclick="filterTheme('guerra'); return false;">Guerra</a>
+        <a href="#" onclick="filterTheme('volo'); return false;">Volo</a>
+        <a href="#" onclick="filterTheme('femminilita'); return false;">Femminilità</a>
+        <a href="#" onclick="filterTheme('infanzia'); return false;">Infanzia</a>
+        <a href="#" onclick="filterTheme('crescita'); return false;">Crescita</a>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+<!-- GRID FILM -->
+<section class="section">
+
+  <div class="grid">
+
+    <!-- PROFILE CARDS -->
+
+    <div class="profile-card" id="mononoke" data-year="1997" data-period="primo" data-theme="natura guerra femminilita">
+      <img src="img/mononoke.jpg" alt="Principessa Mononoke">
+      <h1>Principessa Mononoke</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>1997</p>
+      <a href="mononoke.html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="airone" data-year="2023" data-period="terzo" data-theme="infanzia crescita">
+      <img src="img/airone.jpg" alt="Il ragazzo e l'airone">
+      <h1>Il ragazzo e l'airone</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>2023</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="vento" data-year="2013" data-period="terzo" data-theme="volo guerra">
+      <img src="img/vento.jpg" alt="Si alza il vento">
+      <h1>Si alza il vento</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>2013</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="ponyo" data-year="2008" data-period="secondo" data-theme="infanzia natura">
+      <img src="img/ponyo.jpg" alt="Ponyo sulla scogliera">
+      <h1>Ponyo sulla scogliera</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>2008</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="howl" data-year="2004" data-period="secondo" data-theme="femminilita crescita">
+      <img src="img/howl.jpg" alt="Il castello errante di Howl">
+      <h1>Il castello errante di Howl</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>2004</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="spiritedaway" data-year="2001" data-period="secondo" data-theme="femminilita crescita">
+      <img src="img/spiritedaway.jpg" alt="La citta' incantata">
+      <h1>La citta' incantata</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>2001</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="porco" data-year="1992" data-period="primo" data-theme="volo femminilita guerra">
+      <img src="img/porco.jpg" alt="Porco rosso">
+      <h1>Porco rosso</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>1992</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="kiki" data-year="1989" data-period="primo" data-theme="infanzia femminilita crescita volo">
+      <img src="img/kiki.jpg" alt="Kiki consegne a domicilio">
+      <h1>Kiki consegne a domicilio</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>1989</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="totoro" data-year="1988" data-period="primo" data-theme="infanzia natura crescita">
+      <img src="img/totoro.jpg" alt="Il mio vicino Totoro">
+      <h1>Il mio vicino Totoro</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>1988</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="laputa" data-year="1986" data-period="primo" data-theme="volo natura">
+      <img src="img/laputa.jpg" alt="Il castello nel cielo">
+      <h1>Il castello nel cielo</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>1986</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+    <div class="profile-card" id="nausicaa" data-year="1984" data-period="primo" data-theme="femminilita natura guerra">
+      <img src="img/nausicaa.jpg" alt="Nausicaa della valle del vento">
+      <h1>Nausicaa della valle del vento</h1>
+      <p class="title">Hayao Miyazaki</p>
+      <p>1984</p>
+      <a href=".html">
+        <button>Vai alla pagina</button>
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TIMELINE STORICA -->
+<section class="section" id="timeline">
+
+  <h2>Timeline del cinema di Miyazaki</h2>
+
+  <div class="timeline">
+
+    <!-- 1984–1997 -->
+    <div class="container left" onclick="filterPeriod('primo')">
+      <div class="content">
+        <h3>1984 – 1997</h3>
+        <p>
+          Fase iniziale e consolidamento del linguaggio visivo dello Studio Ghibli.
+          Temi centrali: natura, guerra e rapporto tra uomo e ambiente.
+        </p>
+      </div>
+    </div>
+
+
+    <!-- 2001–2008 -->
+   <div class="container right" onclick="filterPeriod('secondo')">
+      <div class="content">
+        <h3>2001 – 2008</h3>
+        <p>
+          Fase della maturità artistica: mondi iconici, apertura al grande pubblico e premi della critica.
+        </p>
+      </div>
+    </div>
+
+    <!-- 2013–2023 -->
+    <div class="container left" onclick="filterPeriod('terzo')">
+      <div class="content">
+        <h3>2013 – 2023</h3>
+        <p>
+          Ultima fase: introspezione, riflessione sul tempo e chiusura del percorso creativo del regista.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<div class="pagination">
+
+  <a href="index.html">1</a>
+  <a href="catalogo.html" class="active">2</a>
+  <a href="mononoke.html">3</a>
+  <a href="web-project-plan.html">4</a>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <p>Copyright (c) 2026 Miyazaki Web Atlas</p>
+
+  <p>
+    <a href="#top">Credits</a> |
+    <a href="#top">Licenze</a> |
+    <a href="web-project-plan.html">Web Project Plan</a> |
+    <a href="https://instagram.com" target="_blank">Instagram</a>
+  </p>
+
+</footer>
+
+
+<script>
+
+function toggleDropdown() {
+  document.getElementById("themeDropdown").classList.toggle("show");
+}
+
+
+/* =========================
+   FILTRO PER TEMI
+========================= */
+
+function filterTheme(theme) {
+
+  const cards = document.querySelectorAll(".profile-card");
+
+  cards.forEach(card => {
+
+    const themes = card.dataset.theme;
+
+    if (theme === "all" || (themes && themes.includes(theme))) {
+      card.style.display = "flex";
+    } else {
+      card.style.display = "none";
+    }
+
+  });
+
+  document.getElementById("themeDropdown").classList.remove("show");
+}
+
+
+/* =========================
+   FILTRO PER PERIODO TIMELINE
+========================= */
+
+function filterPeriod(period) {
+
+  const cards = document.querySelectorAll(".profile-card");
+
+  cards.forEach(card => {
+
+    const filmPeriod = card.dataset.period;
+
+    if (filmPeriod === period) {
+      card.style.display = "flex";
+    } else {
+      card.style.display = "none";
+    }
+
+  });
+
+  document.querySelector(".grid").scrollIntoView({
+    behavior: "smooth"
+  });
+
+}
+
+
+
+</script>
+
+
+</body>
+</html>

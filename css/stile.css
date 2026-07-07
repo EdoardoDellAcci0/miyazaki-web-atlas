@@ -1,0 +1,50 @@
+/*Prima regola applicata all'elemento o anche selettore body*/
+body {
+	background-image: url("../Img/azzurro.png");
+	font-family: arial;
+}
+
+
+
+h1 {
+	background-color: #0080ff;
+	border: 5px dotted #99ff99;
+	border-radius: 10px;
+	width: 250px;
+	height: 80px;
+	font-family: Lucida Console;
+
+}
+
+h2 {
+	background-color: #0080ff;
+}
+
+.indice {
+	background-color: #0080ff;
+}
+
+h1, h2, .indice {
+	padding: 10px;
+}
+
+.introduzione img {
+	margin-left: 700px;
+}
+
+
+blockquote {
+	border-left: 7px solid blue;
+	padding-left: 5px;
+	background-color: lightgray;
+}
+
+
+a:link a:visited{
+	color:green;
+	text-decoration:none;
+}
+
+a:hover {
+	color:black;
+}

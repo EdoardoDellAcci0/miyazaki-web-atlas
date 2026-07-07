@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miyazaki Web Atlas - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">🗺️ Miyazaki Web Atlas</a>
+            <button class="navbar-expand-lg navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="collezione.html">Collezione</a></li>
+                    <li class="nav-item"><a class="nav-link" href="film-esempio.html">Scheda Film</a></li>
+                    <li class="nav-item"><a class="nav-link" href="documentazione.html">Documentazione</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 text-center text-lg-start bg-dark text-white" style="background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.9)), url('https://via.placeholder.com/1200x400') no-repeat center center/cover;">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold border-0">L'Universo Concettuale di Hayao Miyazaki</h1>
+                    <p class="lead text-muted">Una biblioteca digitale per esplorare la filosofia, la psicologia e la sociologia dietro i capolavori dello Studio Ghibli. Una guida per una consultazione post-visione.</p>
+                    <a href="collezione.html" class="btn btn-info btn-lg mt-3 text-dark fw-bold">Esplora la Collezione</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section class="mb-5">
+            <h2 class="text-center mb-4">Opere in Evidenza</h2>
+            <div id="carouselFilm" class="carousel slide mx-auto" data-bs-ride="carousel" style="max-width: 800px;">
+                <div class="carousel-inner rounded shadow">
+                    <div class="carousel-item active">
+                        <img src="https://via.placeholder.com/800x400/1e293b/fff?text=La+Città+Incantata" class="d-block w-100" alt="La Città Incantata">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+                            <h5>La Città Incantata (2001)</h5>
+                            <p>Un viaggio iniziatico sul passaggio all'età adulta e la critica al consumismo sfrenato.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://via.placeholder.com/800x400/1e293b/fff?text=Il+Ragazzo+e+l'Airone" class="d-block w-100" alt="Il Ragazzo e l'Airone">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+                            <h5>Il Ragazzo e l'Airone (2023)</h5>
+                            <p>L'elaborazione del lutto e la costruzione del proprio mondo attraverso la fantasia.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://via.placeholder.com/800x400/1e293b/fff?text=Princess+Mononoke" class="d-block w-100" alt="Princess Mononoke">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+                            <h5>Princess Mononoke (1997)</h5>
+                            <p>Il violento conflitto tra il progresso tecnologico umano e le divinità della Natura.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselFilm" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselFilm" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="my-5">
+            <h2 class="mb-4">Timeline della Filmografia</h2>
+            <p class="text-muted">Clicca sulle tappe cronologiche per accedere direttamente alle analisi socio-filosofiche delle singole pellicole.</p>
+            <div class="row row-cols-2 row-cols-md-4 g-4 text-center timeline-container">
+                <div class="col">
+                    <div class="card h-100 ghibli-card p-2">
+                        <span class="text-info fw-bold">1984</span>
+                        <img src="https://via.placeholder.com/150x220" class="card-img-top my-2 rounded" alt="Nausicaä">
+                        <div class="card-body p-1">
+                            <a href="film-esempio.html" class="link-light text-decoration-none stretched-link"><h6>Nausicaä</h6></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 ghibli-card p-2">
+                        <span class="text-info fw-bold">1988</span>
+                        <img src="https://via.placeholder.com/150x220" class="card-img-top my-2 rounded" alt="Totoro">
+                        <div class="card-body p-1">
+                            <a href="#" class="link-light text-decoration-none stretched-link"><h6>Il mio vicino Totoro</h6></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 ghibli-card p-2">
+                        <span class="text-info fw-bold">2001</span>
+                        <img src="https://via.placeholder.com/150x220" class="card-img-top my-2 rounded" alt="La città incantata">
+                        <div class="card-body p-1">
+                            <a href="film-esempio.html" class="link-light text-decoration-none stretched-link"><h6>La città incantata</h6></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 ghibli-card p-2">
+                        <span class="text-info fw-bold">2023</span>
+                        <img src="https://via.placeholder.com/150x220" class="card-img-top my-2 rounded" alt="Il ragazzo e l'airone">
+                        <div class="card-body p-1">
+                            <a href="#" class="link-light text-decoration-none stretched-link"><h6>Il ragazzo e l'airone</h6></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-1">Miyazaki Web Atlas © 2026 - Risorsa Digitale per l'esame di Informatica Umanistica</p>
+            <p class="small">Seguici su <a href="#" class="text-info">Instagram</a> | Consulta la <a href="documentazione.html" class="text-info">Documentazione di Progetto</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
